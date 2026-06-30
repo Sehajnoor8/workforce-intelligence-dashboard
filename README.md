@@ -1,18 +1,23 @@
-# Workforce Intelligence & Career Analytics Dashboard
+# 📊 Workforce Intelligence & Career Analytics Dashboard
 
-## Project Overview:
-This project analyzes LinkedIn job market data using Power BI to uncover workforce trends, hiring patterns, salary insights, remote work adoption, and in-demand job functions. The dashboard enables recruiters, business leaders, and job seekers to make data-driven decisions through interactive visualizations.
+An interactive Power BI dashboard built to analyze workforce trends, hiring patterns, salary insights, and job function analytics using LinkedIn job market data.
 
-## Project Objectives: 
-- Analyze hiring trends across industries
-- Identify top hiring companies
-- Compare salary distributions
-- Explore work type and remote hiring patterns
-- Discover the most in-demand job functions
-- Build an executive dashboard for workforce intelligence
-- Dashboard Pages
+## 🚀 Project Overview
+This project analyzes **15,886 LinkedIn job postings**, **6,063 companies**, and **981 salary records** to uncover actionable insights into hiring trends, salary distribution, remote work adoption, and job functions.
 
-# Executive Command Centre
+The dashboard is designed for recruiters, business leaders, and job seekers to make data-driven workforce decisions.
+
+## 🛠️ Tech Stack
+
+- Power BI
+- SQL
+- DAX
+- Power Query
+- Data Modeling
+
+## 📈 Dashboard Pages
+
+### 1. Executive Command Centre
 - Total Jobs
 - Total Companies
 - Average Salary
@@ -21,13 +26,13 @@ This project analyzes LinkedIn job market data using Power BI to uncover workfor
 - Average Applications
 - Total Industries
 
-# Hiring Intelligence
-- Top Hiring Cities
+### 2. Hiring Intelligence
 - Companies Hiring Most
+- Top Hiring Cities
+- Remote Work Distribution
 - Work Type Distribution
-- Remote vs On-site Hiring
 
-# Salary Intelligence
+### 3. Salary Intelligence
 - Average Salary
 - Highest Salary
 - Lowest Salary
@@ -36,38 +41,43 @@ This project analyzes LinkedIn job market data using Power BI to uncover workfor
 - Salary by Experience Level
 - Salary by Work Type
 
-# Job Function Intelligence
-- Most In-demand Skills
+### 4. Job Function Intelligence
+- Top Job Functions
 - Highest Paying Job Functions
 - Demand vs Salary Analysis
-- Function Salary Comparison
+- Function KPIs
+  
+## 📊 Key Insights
+- IT is the most demanded job function.
+- Full-time roles dominate the job market.
+- Executive positions have the highest average salaries.
+- San Francisco is among the highest-paying locations.
+- Remote jobs account for approximately 15% of total postings.
 
-## Tools Used
-- Power BI
--SQL
-- DAX
-- Power Query
-- Data Modeling
-- Dataset
+## 📁 Repository Structure
+Dataset/
+Documentation/
+Images/
+PowerBI/
+README.md
 
-## LinkedIn Job Posting Dataset
-- 15,886 Job Postings
-- 6,063 Companies
-- 981 Salary Records
-
-## Skills Demonstrated
+## 🎯 Skills Demonstrated
 - Dashboard Design
-- Data Cleaning
 - Data Modeling
 - DAX
-- KPI Development
+- SQL Analytics
 - Business Intelligence
+- KPI Development
 - Data Visualization
 - Workforce Analytics
 
-# Future Improvements
-- Predictive salary analytics
-- AI skill trend forecasting
-- Python integration
-- Machine learning models
-- Automated data refresh
+## 📌 Future Enhancements
+- Predictive Salary Analytics
+- AI Skill Trend Analysis
+- Dynamic Tooltips
+- Bookmark Navigation
+- Automated Data Refresh
+
+## 👤 Author
+**Sehajnoor Kaur**
+If you found this project interesting, feel free to connect with me on LinkedIn.
